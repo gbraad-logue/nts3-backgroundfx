@@ -1,7 +1,7 @@
 Logue BackgroundFX
 ==================
 
-Store the runtime descriptor passed during initialization so we can access the get_raw_input() API later during rendering.
+Store the runtime descriptor passed during initialization so we can access the `get_raw_input()` API later during rendering.
 
 ```c
   // Runtime descriptor for background effect support
@@ -42,7 +42,7 @@ Modified `unit_render()`
   }
 ```
 
-Instead of using the in parameter (which is affected by effect on/off state), we now access the raw input buffer via get_raw_input(). This makes the effect run continuously in the background without requiring the HOLD button to be pressed.
+Instead of using the `in` parameter (which is affected by effect on/off state), we now access the raw input buffer via `get_raw_input()`. This makes the effect run continuously in the background without requiring the HOLD button to be pressed.
 
 
 ## How it works
