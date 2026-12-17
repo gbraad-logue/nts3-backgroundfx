@@ -1,4 +1,4 @@
-Logue BackgroundFX
+NTS-3 BackgroundFX
 ==================
 
 Store the runtime descriptor passed during initialization so we can access the `get_raw_input()` API later during rendering.
